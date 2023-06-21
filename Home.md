@@ -12,7 +12,7 @@ _A medida que avancemos vamos a ir actualizando el mismo_
 - Trabajamos en equipo por medio de la metodología **SCRUM** creando nuestro proyecto dentro de GitHub. ([projects](https://github.com/orgs/CodeSystem2022/projects/845))
 - En la primera instancia, en reunión virtual, nos dividimos las tareas correspondientes para subir cada código que forma parte del proyecto.
 - Ya divididos cada miembro trabaja en su local para así realizar, de manera progresiva el correspondiente _pull_, cada integrante desde su rama.
-- Tenemos la participación de un _Scrum Master_ que se encarga de ralizar el cada sprint del proyecto con sus respectivas Issues en GitHub, pero entre todos vamos a ir corrigiendo y ayudando para la optimización del trabajo.
+- Tenemos la participación de un _Scrum Master_ que se encarga de ralizar cada Sprint del proyecto con sus respectivas Issues en GitHub, pero entre todos vamos a ir corrigiendo y ayudando para la optimización del trabajo.
 - Mientras realizamos lo que nos corresponde a cada uno vamos a ir registrando cada paso por medio de videos. 
 - Al finalizar tenemos que entregar el video al profesor de cátedra Ariel Betancud para su evaluación.
 
