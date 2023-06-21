@@ -8,7 +8,7 @@
 **DESCRIPCIÓN**
 ***
 ### Compartimos mediante este Wiki la organización de CodeStyle para la realización de este Proyecto Integrador:
-_A medida que avancemos vamos a ir actualizando este Wiki_
+_A medida que avancemos vamos a ir actualizando el mismo_
 - Trabajamos en equipo por medio de la metodología **SCRUM** creando nuestro proyecto dentro de GitHub. ([projects](https://github.com/orgs/CodeSystem2022/projects/845))
 - En la primera instancia, en reunión virtual, nos dividimos las tareas correspondientes para subir cada código que forma parte del proyecto.
 - Ya divididos cada miembro trabaja en su local para así realizar, de manera progresiva el correspondiente _pull_, cada integrante desde su rama.
